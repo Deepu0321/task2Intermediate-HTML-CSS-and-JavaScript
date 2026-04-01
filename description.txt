@@ -1,0 +1,7 @@
+In Task-2, I worked on improving my skills in HTML, CSS, and JavaScript by building interactive web elements. First, I created a contact form using HTML and styled it using CSS to make it visually appealing. The form includes input fields such as name, email, and message.
+
+Next, I implemented JavaScript form validation to ensure that all fields are filled correctly and that the email format is valid. This helped me understand how to handle user input and improve form reliability.
+
+Additionally, I developed a dynamic to-do list using JavaScript, where users can add and remove tasks in real time. This project helped me learn DOM manipulation and how to update webpage content dynamically based on user actions.
+
+Overall, this task enhanced my understanding of form creation, validation, and interactive features using JavaScript.
